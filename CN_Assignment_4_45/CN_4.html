@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swara Yerawar | AIML Portfolio</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+      font-family: "Segoe UI", Arial, sans-serif;
+      min-height: 100vh;
+    }
+    .navbar {
+      background-color: #007bff !important;
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+    }
+    .container {
+      margin-top: 60px;
+    }
+    .profile-card {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .profile-card img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+    .profile-card h2 {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    .profile-card p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+    .bubble-card {
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+    .bubble-card:hover {
+      transform: translateY(-5px);
+    }
+    .nav-pills .nav-link.active {
+      background-color: #007bff !important;
+    }
+    h4 {
+      color: #007bff;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      padding: 20px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">Swara Yerawar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container" id="about">
+  <!-- Profile Section -->
+  <div class="profile-card">
+    <img src="https://media.licdn.com/dms/image/v2/D5603AQGRzhcqBH1K5Q/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1711623081726?e=1762992000&v=beta&t=GFx1uL2drJGJZx9K2ieKWO2neVZ7Gshmz7NqkdLS470" alt="Profile Picture">
+    <h2>Swara Yerawar</h2>
+    <p><em>3rd Year AIML Student @ VIT | Passionate about AI, ML, and Building Innovative Solutions</em></p>
+  </div>
+
+  <div class="row" id="projects">
+    <div class="col-md-3">
+      <!-- Nav Pills -->
+      <ul class="nav nav-pills flex-column" id="projectTabs">
+        <li class="nav-item"><a class="nav-link active" data-bs-toggle="pill" href="#sdp">SDP</a></li>
+        <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#edi">EDI</a></li>
+        <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#pub">DT</a></li>
+        <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#course">Course Projects</a></li>
+      </ul>
+    </div>
+    
+    <div class="col-md-9">
+      <!-- Tab Content -->
+      <div class="tab-content">
+        
+        <!-- SDP -->
+        <div class="tab-pane fade show active" id="sdp">
+          <h4>Software Development Project (SDP)</h4>
+          <div class="bubble-card">
+            <h5>Smart Mentor Recommendation System</h5>
+            <p>A full-stack platform using <strong>FastAPI, MySQL, NLP, and Machine Learning</strong> to match students with mentors.</p>
+            <ul>
+              <li>Secure authentication & scalable database models</li>
+              <li>Real-time chat and interactive dashboards</li>
+              <li>Automated mentor-student matching algorithms</li>
+              <li>End-to-end product development from API to UX</li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- EDI -->
+        <div class="tab-pane fade" id="edi">
+          <h4>Engineering Design and Innovation (EDI)</h4>
+          
+          <div class="bubble-card">
+            <h5>Smart Book Recommendation Engine</h5>
+            <p>Developed a recommendation engine using <strong>sentiment analysis, collaborative filtering, and cosine similarity</strong>.</p>
+            <ul>
+              <li>Achieved 95% recommendation accuracy</li>
+              <li>Improved user engagement across devices</li>
+            </ul>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>Dropout Prediction Using ML Models</h5>
+            <p>Compared Logistic Regression, Random Forest, XGBoost, and Neural Networks for predicting dropout risks.</p>
+            <ul>
+              <li>Identified socio-economic and academic factors</li>
+              <li>Designed interpretable dashboards for policymakers</li>
+            </ul>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>AI-Powered Healthcare Chatbot</h5>
+            <p>A conversational assistant for medical queries built using <strong>Dialogflow + PyTorch NLP</strong>.</p>
+            <ul>
+              <li>Trained on FAQs & symptom datasets</li>
+              <li>Suggested medical actions and possible conditions</li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Publications -->
+        <div class="tab-pane fade" id="pub">
+          <h4>DT - Design Thinking</h4>
+          
+          <div class="bubble-card">
+            <h5>“A Comparative Analysis of Machine Learning Models for Dropout Prediction.”</h5>
+            <p><strong>Accepted in Springer LNNS Series (ICDPN 2025, Scopus Indexed, Top 20% Accepted Papers)</strong>.</p>
+            <p>This research explored various ML models (Logistic Regression, Random Forest, XGBoost, and Neural Networks) to identify at-risk students. The study developed an early-warning framework for reducing dropout rates in higher education institutions.</p>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>“Handwritten Devanagari Text Recognition Through OCR.”</h5>
+            <p><strong>Accepted in Elsevier SSRN Reputed Series (ICDPN 2025, Top 20% Accepted Papers)</strong>.</p>
+            <p>Proposed an AI-powered OCR pipeline for recognizing handwritten Devanagari scripts. Integrated computer vision and deep learning techniques, enhancing recognition accuracy for non-standard handwriting in regional Indian languages.</p>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>“Brain Tumor Detection System.”</h5>
+            <p><strong>Published in IJARESM, Volume 12, Issue 10, October 2024</strong>.</p>
+            <p>Developed a CNN-based model for automated brain tumor classification from MRI images. The system aids radiologists in early tumor detection, improving diagnostic accuracy and reducing analysis time.</p>
+          </div>
+        </div>
+        
+        <!-- Course Projects -->
+        <div class="tab-pane fade" id="course">
+          <h4>Course Projects</h4>
+          
+          <div class="bubble-card">
+            <h5>Handwritten Hindi Text Recognition</h5>
+            <p>An AI-powered OCR tool created with <strong>React.js frontend + LLM-based API integration</strong>.</p>
+            <ul>
+              <li>Extracted text from Hindi handwriting</li>
+              <li>Provided auto-generated flowcharts and quizzes</li>
+              <li>Deployed on Vercel, GitHub version-controlled</li>
+            </ul>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>Customer Tracking Trolley</h5>
+            <p>An IoT-based smart trolley designed using <strong>Arduino Mega</strong> with ultrasonic + infrared sensors.</p>
+            <ul>
+              <li>Auto-follows customers inside a store</li>
+              <li>RFID billing reduces checkout time</li>
+              <li>TFT display integration for live updates</li>
+            </ul>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>Fake News Detection using BERT</h5>
+            <p>Developed a misinformation detection system leveraging <strong>BERT transformer embeddings</strong>.</p>
+            <ul>
+              <li>Achieved 97% F1 score</li>
+              <li>Applied to large-scale news datasets</li>
+            </ul>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>Autonomous Traffic Signal Controller</h5>
+            <p>A real-time <strong>YOLOv8 object detection</strong> system to regulate traffic signals based on vehicle density.</p>
+            <ul>
+              <li>Reduced congestion during peak hours</li>
+              <li>Edge-deployed for faster execution</li>
+            </ul>
+          </div>
+          
+          <div class="bubble-card">
+            <h5>Personalized Learning Assistant</h5>
+            <p>An LLM-based tutor integrated with <strong>React</strong> that generates flashcards, quizzes, and summaries.</p>
+            <ul>
+              <li>Adaptive content generation</li>
+              <li>Improved student engagement with interactive dashboards</li>
+            </ul>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Section -->
+<div class="container" id="contact">
+  <footer>
+    <h5>Contact Me</h5>
+    <p>Email: <a href="mailto:swara.yerawar@example.com">swara.yerawar@example.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/swara-yerawar/" target="_blank">linkedin.com/in/swara-yerawar</a></p>
+    <p>GitHub: <a href="https://github.com/swara-yerawar" target="_blank">github.com/swara-yerawar</a></p>
+  </footer>
+</div>
+
+<!-- jQuery and Bootstrap Bundle -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  $('#projectTabs a').on('shown.bs.tab', function (e) {
+    console.log("Active Tab: " + $(e.target).text());
+  });
+</script>
+
+</body>
+</html>
